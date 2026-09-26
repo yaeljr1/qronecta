@@ -1,0 +1,118 @@
+route_id,clave,nombre,prefijo,tipo_ruta,tiene_servicio,color,color_texto,n_paradas,viajes_lv,viajes_sab,viajes_dom,primera_salida,ultima_salida,intervalo_min,duracion_mediana_min
+90,L51,Alameda - Santa Barbara,L,Local,1,#f2ac32,#000000,50,120,120,96,04:50,22:13,17.0,34.2
+91,L52,Segundo Barrio De Dolores - El Mirador,L,Local,1,#f2ac32,#000000,8,152,156,132,05:00,22:42,10.0,6.2
+92,L53,Terminal Balvanera - Lourdes,L,Local,1,#f2ac32,#000000,25,190,144,152,04:55,22:49,11.0,15.6
+93,L54,Terminal Balvanera - Col 20 De Enero,L,Local,1,#f2ac32,#000000,26,190,180,144,04:37,22:56,10.0,21.4
+94,L55,Terminal Balvanera - Los Angeles,L,Local,1,#f2ac32,#000000,17,108,68,68,04:45,22:15,20.0,13.3
+95,L56,Terminal Balvanera - Fracc Piramides,L,Local,1,#f2ac32,#000000,21,112,98,96,04:59,22:55,18.0,10.0
+96,C21,Las Flores - Fracc Fray Junipero Serra,C,Complementaria,1,#18b780,#000000,126,148,138,122,05:00,22:02,14.0,104.4
+97,C22,Fracc Santuarios - Penal,C,Complementaria,1,#18b780,#000000,137,112,112,96,05:00,21:27,18.0,95.1
+98,C23,Lomas De La Cruz - Terminal De Autobuses (taq),C,Complementaria,1,#18b780,#000000,130,138,122,116,05:00,22:00,15.0,95.0
+99,T01,Terminal Balvanera - Los Heroes,T,Troncal,1,#e97936,#000000,68,172,132,132,00:20,23:50,13.0,61.5
+112,L103,El Pozo - Uaq Aeropuerto,L,Local,1,#f2ac32,#000000,23,31,31,30,05:00,20:30,31.0,35.5
+113,L104,La Pradera - Zibata,L,Local,1,#f2ac32,#000000,20,79,65,51,05:00,21:28,13.0,35.6
+114,L105,Penal - Zibata,L,Local,1,#f2ac32,#000000,8,32,32,30,05:20,20:50,30.0,30.1
+128,L100,Av De La Luz - Terminal Balvanera,L,Local,1,#f2ac32,#000000,37,46,46,38,05:00,21:52,23.0,64.4
+129,L101,Terminal Blavanera - Imss H Gral No 1,L,Local,1,#f2ac32,#000000,57,38,38,32,05:00,21:48,28.0,82.1
+130,L102,Valle Dorado - Terminal Balvanera,L,Local,1,#f2ac32,#000000,10,49,49,43,05:00,21:00,20.0,27.1
+134,C26,Terminal De Autobuses (taq) - Av Zaragoza,C,Complementaria,1,#18b780,#000000,67,126,119,98,04:55,21:40,16.0,41.4
+136,C28,Av Del Parque - Av Zaragoza,C,Complementaria,1,#18b780,#000000,51,131,122,98,05:03,21:36,16.0,37.6
+138,C30,Alameda - Cto Moises Solana,C,Complementaria,1,#18b780,#000000,21,100,86,88,05:10,21:45,20.0,12.0
+139,C32,Blvd De Los Gobernadores - Av Tecnologico,C,Complementaria,1,#18b780,#000000,56,120,120,78,05:00,21:20,15.0,38.0
+140,L107,Lazaro Cardenas - Criq Queretaro,L,Local,1,#f2ac32,#000000,36,29,29,27,05:00,20:52,34.0,65.7
+160,L59,San Pedrito El Alto - Linda Vista,L,Local,1,#f2ac32,#000000,60,72,72,72,05:00,21:41,27.0,25.4
+162,L109,Socavon - Alameda,L,Local,1,#f2ac32,#000000,52,55,52,40,05:00,21:47,19.0,64.9
+163,L110,Corporativo Santander - Colinas De Menchaca,L,Local,1,#f2ac32,#000000,56,56,81,64,05:03,21:43,19.0,80.3
+164,L111,Victoria Popular - Prepa Norte Uaq,L,Local,1,#f2ac32,#000000,12,21,21,19,05:00,21:00,48.0,34.1
+233,L113,Blvd De Las Americas - El Santuario Del Pueblito,L,Local,1,#f2ac32,#000000,38,44,44,38,05:00,21:02,23.0,46.5
+234,L117,Reforma Agraria - Niños Heroes,L,Local,1,#f2ac32,#000000,12,33,33,29,05:00,21:00,30.0,37.8
+245,C58,Fracc Vistana - Puerta Navarra,C,Complementaria,1,#18b780,#000000,54,137,120,121,05:00,22:00,15.0,36.8
+255,T11,Terminal Balvanera - Parque Industrial Queretaro,T,Troncal,1,#e97936,#000000,96,150,121,121,04:55,22:00,14.0,88.9
+256,T12,Av De La Luz - Real Solare,T,Troncal,1,#e97936,#000000,74,192,135,135,00:20,23:40,11.0,92.4
+257,C66,Santa Rosa Jauregui - Av De La Luz,C,Complementaria,1,#18b780,#000000,106,194,144,126,05:00,21:32,10.0,73.9
+273,L119,Santa Rosa Jauregui - Buenavista,L,Local,1,#f2ac32,#000000,61,88,50,49,04:50,21:27,12.0,81.8
+274,L150,Mompani - La Obrera,L,Local,1,#f2ac32,#000000,32,37,37,33,04:50,21:38,28.0,91.0
+275,L124,Santa Rosa Jauregui - La Solana,L,Local,1,#f2ac32,#000000,33,75,60,59,04:50,21:20,14.0,47.0
+276,L120,Santa Rosa Jauregui - La Cantera,L,Local,1,#f2ac32,#000000,49,33,33,22,04:50,21:42,33.0,75.8
+277,L121,Santa Rosa Jauregui - Cañada De La Monja,L,Local,1,#f2ac32,#000000,43,35,36,23,04:55,21:44,30.0,62.5
+278,L122,Santa Rosa Jauregui - Casa Blanca,L,Local,1,#f2ac32,#000000,7,24,24,20,04:50,21:50,45.0,2.4
+279,L123,Santa Rosa Jauregui - San Miguelito,L,Local,1,#f2ac32,#000000,7,34,34,30,04:50,20:50,30.0,4.1
+280,L114,Santa Rosa Jauregui - Cecyteq 09 Montenegro,L,Local,1,#f2ac32,#000000,37,194,194,150,04:50,21:48,5.0,24.1
+281,L115,Leyes De Reforma - Corporativo Santander,L,Local,1,#f2ac32,#000000,12,46,46,39,05:00,21:30,22.0,44.7
+283,C67,Jardines De Jurica - La Obrera,C,Complementaria,1,#18b780,#000000,84,97,84,68,05:00,21:23,11.0,103.8
+314,C70,Santa Rosa Jauregui - La Pradera,C,Complementaria,1,#18b780,#000000,65,67,56,42,05:00,21:30,15.0,97.2
+315,L161,Cipres Iv - Av De La Luz,L,Local,1,#f2ac32,#000000,31,39,39,33,05:00,21:39,27.0,52.5
+316,C71,Av De La Luz - Parque Industrial Queretaro,C,Complementaria,1,#18b780,#000000,57,50,46,35,05:00,21:27,21.0,117.7
+319,C24,La Pradera - Bosques Del Cimatario,C,Complementaria,1,#18b780,#000000,106,130,110,108,05:00,21:52,15.5,73.8
+320,C25,El Pozo - Cecati 17,C,Complementaria,1,#18b780,#000000,31,61,57,45,05:10,21:53,17.0,41.9
+321,C27,Vista Azul - Paseos Del Pedregal,C,Complementaria,1,#18b780,#000000,121,188,160,148,05:00,22:03,11.0,71.6
+322,C29,Terminal De Autobuses (taq) - Los Olvera,C,Complementaria,1,#18b780,#000000,93,126,90,78,05:00,22:07,15.0,54.2
+323,C31,Paseos De San Miguel - Independencia,C,Complementaria,1,#18b780,#000000,95,127,124,105,05:00,21:55,15.0,71.9
+324,C33,Fracc Fray Junipero Serra - Independencia,C,Complementaria,1,#18b780,#000000,114,82,66,60,05:00,21:46,13.0,122.8
+325,C34,Terminal De Autobuses (taq) - La Pradera,C,Complementaria,1,#18b780,#000000,125,139,130,110,04:45,22:00,15.0,72.6
+326,C35,Blvd De Las Americas - Fracc Fray Junipero Serra,C,Complementaria,1,#18b780,#000000,136,132,121,110,04:50,22:00,16.0,73.0
+327,C36,Bolaños - Ciudad Del Sol,C,Complementaria,1,#18b780,#000000,107,90,65,56,04:45,22:02,22.0,79.7
+328,C37,Bolaños Ii - Cecati 17,C,Complementaria,1,#18b780,#000000,14,170,136,128,05:10,22:06,12.0,15.4
+329,C38,Rancho San Antonio - Alameda,C,Complementaria,1,#18b780,#000000,24,168,140,128,04:58,22:03,12.0,21.2
+330,C39,Blvd De Las Americas - Av De Las Torres,C,Complementaria,1,#18b780,#000000,60,86,92,113,05:05,21:40,25.0,44.4
+331,C40,Blvd De Las Americas - Las Teresas,C,Complementaria,1,#18b780,#000000,85,70,76,55,05:00,22:05,29.0,78.8
+332,C41,Blvd De Las Americas - Cerrito Colorado,C,Complementaria,1,#18b780,#000000,89,186,172,138,05:00,21:52,11.0,85.2
+333,C42,Hacienda La Gloria - Colinas De La Piedad,C,Complementaria,1,#18b780,#000000,87,118,98,78,05:00,21:11,17.0,85.6
+334,C43,Col Sergio Villaseñor - Candiles,C,Complementaria,1,#18b780,#000000,136,168,136,116,05:00,21:36,12.0,83.4
+335,C44,San Pablo - El Portico,C,Complementaria,1,#18b780,#000000,107,192,140,96,05:10,21:57,11.0,68.3
+336,C46,Los Olvera - Uteq,C,Complementaria,1,#18b780,#000000,134,137,126,120,04:50,21:40,14.0,84.7
+337,C47,Terminal De Autobuses (taq) - Cam Corregidora,C,Complementaria,1,#18b780,#000000,119,88,88,72,05:00,22:51,23.0,71.5
+338,C48,Blvd De Las Americas - Fracc Vistana,C,Complementaria,1,#18b780,#000000,117,143,143,100,05:00,22:12,14.0,63.8
+339,C49,Fracc Vistana - Independencia,C,Complementaria,1,#18b780,#000000,81,112,88,80,05:00,22:05,9.0,102.9
+340,C50,Col 10 De Abril - Mercado La Cruz,C,Complementaria,1,#18b780,#000000,149,76,71,63,04:50,21:12,26.0,104.2
+341,C51,Blvd De Las Americas - Rancho San Pedro,C,Complementaria,1,#18b780,#000000,159,193,156,134,05:00,21:48,11.0,101.5
+342,C52,Paseos De San Miguel - Fracc Vistana,C,Complementaria,1,#18b780,#000000,165,166,138,108,04:50,21:40,13.0,99.2
+343,C53,Paseos Del Pedregal - Alameda,C,Complementaria,1,#18b780,#000000,65,170,152,138,05:00,22:08,12.0,50.8
+344,C54,Las Americas - Independencia,C,Complementaria,1,#18b780,#000000,52,108,84,64,05:17,22:04,20.0,32.9
+345,C55,Col Sergio Villaseñor - Rancho Bellavista,C,Complementaria,1,#18b780,#000000,117,136,179,131,05:00,21:39,13.0,59.9
+346,C56,Paseos De San Miguel - San Pedrito Peñuelas,C,Complementaria,1,#18b780,#000000,130,109,104,88,04:50,21:45,20.0,73.5
+347,C57,Terminal De Autobuses (taq) - San Pedrito Peñuelas,C,Complementaria,1,#18b780,#000000,50,172,104,73,05:00,21:30,6.0,81.2
+348,C60,La Pradera - Plaza Patio,C,Complementaria,1,#18b780,#000000,105,98,83,80,04:40,21:32,11.0,140.2
+349,C61,Jardines De Azucenas - Mercado La Cruz,C,Complementaria,1,#18b780,#000000,83,71,81,60,05:00,21:54,27.0,73.2
+350,C62,Col Che Guevara - Paseos Del Pedregal,C,Complementaria,1,#18b780,#000000,105,92,81,65,05:00,22:09,22.0,74.4
+351,C63,Ciudad Del Sol - Mercado De La Cruz,C,Complementaria,1,#18b780,#000000,84,138,135,93,05:00,22:00,14.0,71.4
+352,C64,Alameda - El Colorado,C,Complementaria,1,#18b780,#000000,56,192,176,112,05:00,22:00,11.0,40.2
+353,C65,Las Teresas - Hospital Sagrado Corazon De Jesus,C,Complementaria,1,#18b780,#000000,33,152,142,101,05:00,22:11,14.0,31.0
+354,C68,Terminal De Autobuses (taq) - Fracc Eduardo Loarca,C,Complementaria,1,#18b780,#000000,117,123,129,93,04:45,22:10,15.0,87.0
+355,C69,Terminal De Autobuses (taq) - Santa Rosa Jauregui,C,Complementaria,1,#18b780,#000000,113,130,122,116,05:00,22:04,16.0,89.7
+356,L108,Santa Maria Magdalena - La Comer Zaragoza,L,Local,1,#f2ac32,#000000,45,60,53,51,05:00,22:02,18.0,62.0
+357,L112,Lomas Del Marques - Plaza Del Parque,L,Local,1,#f2ac32,#000000,18,108,90,72,05:00,21:54,9.0,46.6
+358,L118,El Salitre - Plaza Del Parque,L,Local,1,#f2ac32,#000000,46,60,60,44,05:00,21:26,17.0,66.9
+359,L151,Santa Maria Magdalena - Tanque,L,Local,1,#f2ac32,#000000,44,41,41,40,05:00,21:40,26.0,79.0
+360,L152,Ejido Modelo - Alameda,L,Local,1,#f2ac32,#000000,18,52,44,44,05:00,22:23,41.0,17.4
+361,L156,Valle De Santiago - Corporativo Santander,L,Local,1,#f2ac32,#000000,53,72,62,58,05:00,21:36,15.0,82.9
+362,L157,Col Che Guevara - La Obrera,L,Local,1,#f2ac32,#000000,18,66,60,60,05:00,22:03,15.0,56.2
+363,L158,Juriquilla (km 15) - La Obrera,L,Local,1,#f2ac32,#000000,71,43,43,33,05:00,21:30,26.0,110.9
+364,L159,El Nabo - La Obrera,L,Local,1,#f2ac32,#000000,58,85,85,64,05:00,22:01,26.0,39.1
+365,L160,Valle De Santiago - La Obrera,L,Local,1,#f2ac32,#000000,42,49,48,36,04:40,21:08,20.0,110.0
+366,L57,Alameda - Santa Barbara,L,Local,1,#f2ac32,#000000,43,130,130,130,05:00,22:24,16.0,34.2
+367,L60,Juncos - La Obrera,L,Local,1,#f2ac32,#000000,72,80,64,48,04:55,22:16,25.0,49.9
+368,L61,Bosques Del Cimatario - Av De Las Torres,L,Local,1,#f2ac32,#000000,57,138,110,80,05:00,21:44,14.0,31.4
+369,L62,Socavon - Alameda,L,Local,1,#f2ac32,#000000,31,102,72,78,05:10,22:03,18.0,14.6
+370,T02,La Pradera - San Jose De Los Olvera,T,Troncal,1,#e97936,#000000,103,142,120,120,00:20,23:50,14.0,75.8
+371,T03,Prados Del Sol - Fracc Vistana,T,Troncal,1,#e97936,#000000,113,164,117,117,04:50,22:00,14.0,93.4
+372,T04,Desarrollo Familiar - Terminal De Autobuses (taq),T,Troncal,1,#e97936,#000000,103,166,130,130,00:00,23:30,13.0,83.3
+373,T05,La Cañada - Los Olvera,T,Troncal,1,#e97936,#000000,124,140,110,110,04:55,22:00,15.0,83.8
+374,T06,Terminal De Autobuses (taq) - Juncos,T,Troncal,1,#e97936,#000000,58,168,160,160,04:50,22:00,12.0,60.8
+375,T07,Blvd De Las Americas - Fracc Vistana,T,Troncal,1,#e97936,#000000,126,166,144,144,00:00,22:50,13.0,91.5
+376,T08,Santa Rosa Jauregui - Terminal De Autobuses Taq,T,Troncal,1,#e97936,#000000,103,190,180,180,05:00,21:56,11.0,89.9
+377,T09,Blvd Peña Flor - Terminal De Autobuses (taq),T,Troncal,1,#e97936,#000000,109,262,176,176,04:45,22:02,9.0,85.8
+378,T10,Hacienda Mompani - Criq Queretaro,T,Troncal,1,#e97936,#000000,143,162,153,153,05:00,22:07,12.0,102.8
+379,T13,La Loma Ix - Alameda,T,Troncal,1,#e97936,#000000,75,132,144,144,05:00,22:00,16.0,76.2
+380,L154,El Tintero - Plaza Del Parque,L,Local,1,#f2ac32,#000000,22,75,60,48,05:00,21:26,13.0,47.3
+381,L155,Rancho Bellavista - Tanque,L,Local,1,#f2ac32,#000000,32,51,48,36,05:00,21:31,20.0,98.6
+382,T14,Terminal De Autobuses (taq) - Pedro Escobedo - La Lira,T,Troncal,1,#e97936,#000000,77,45,46,39,05:15,21:37,25.0,178.1
+383,T15,Terminal Balvanera - Huimilpan,T,Troncal,1,#e97936,#000000,41,64,63,45,05:00,21:09,15.0,90.4
+386,AIQ01,Alameda - Aeropuerto Internacional De Queretaro,AIQ,Aeropuerto,1,#00ffff,#000000,48,22,22,22,05:00,21:05,95.0,70.0
+396,T16,Lagunillas - Alameda,T,Troncal,1,#e97936,#000000,45,80,90,72,04:32,22:03,22.0,45.3
+397,C72,Fracc Viñedos - Prol Av Zaragoza,C,Complementaria,1,#18b780,#000000,17,80,70,60,05:00,22:07,13.0,72.7
+408,C73,Terminal Balvanera - Terminal De Autobuses (taq),C,Complementaria,1,#18b780,#000000,36,56,56,44,05:10,21:22,18.0,71.1
+409,L164,Socavon - Mercado De La Cruz,L,Local,1,#f2ac32,#000000,24,25,25,20,05:00,21:00,40.0,66.8
+413,L162,Santa Rosa Jauregui - Pintillo,L,Local,1,#f2ac32,#000000,29,32,24,24,05:00,20:00,30.0,55.6
+418,C74,Lagunillas - Huimilpan,C,Complementaria,1,#18b780,#000000,36,36,37,34,04:39,21:35,30.0,52.7
+422,L165,Blvd Villas Del Meson - Cumbres Del Lago,L,Local,1,#f2ac32,#000000,43,70,38,32,05:00,21:45,15.0,37.5
