@@ -36,7 +36,7 @@ POB_MIN_MAPA = 500           # en el mapa solo marco en rojo zonas con al menos 
 
 # datos del autor (llena los links si quieres que aparezcan en la sección "Sobre mí")
 AUTOR = "Javier Yael Narváez Olguín"
-CARRERA = "Ingeniería en Datos e Inteligencia Artificial"
+CARRERA = "TSU en Datos e Inteligencia Artificial"
 UNIVERSIDAD = "Universidad Politécnica de Querétaro"
 GITHUB = ""        # por ejemplo: "https://github.com/tu-usuario"
 LINKEDIN = ""      # por ejemplo: "https://www.linkedin.com/in/tu-usuario"
@@ -92,7 +92,7 @@ st.markdown(
     /* tarjetas de números */
     .tarjeta {border-top: 1px solid #3a3a3a; padding: 22px 4px 18px 0; min-height: 150px; margin-bottom: 10px;}
     .tarjeta .numero {font-family: Inter, sans-serif; font-size: 2.7rem; font-weight: 200; color: #ffffff; line-height: 1.05;}
-    .tarjeta .numero.chico {font-size: 1.85rem; padding-top: 10px;}
+    .tarjeta .numero.chico {font-size: clamp(1.3rem, 2.1vw, 1.85rem); padding-top: 10px; white-space: nowrap;}
     .tarjeta.alerta .numero {color: #ff5a5f;}
     .tarjeta .texto {font-family: Inter, sans-serif; font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase;
                      color: #a3a3a3; margin-top: 12px; line-height: 1.6;}
@@ -241,7 +241,7 @@ def seccion(kicker, titulo, texto=None):
 
 def tarjeta(numero, texto, alerta=False):
     clase = "tarjeta alerta" if alerta else "tarjeta"
-    clase_num = "numero chico" if len(str(numero)) > 9 else "numero"
+    clase_num = "numero chico" if len(str(numero)) > 7 else "numero"
     return f'<div class="{clase}"><div class="{clase_num}">{numero}</div><div class="texto">{texto}</div></div>'
 
 
@@ -627,7 +627,7 @@ HTML_PORTADA = """
       <circle cx="15" cy="4" r="3.2" fill="#fff"/><circle cx="30" cy="12" r="3.2" fill="#fff"/></svg>
     <span><b>Qro</b>necta</span>
   </div>
-  <div class="kicker">Proyecto de estancia &nbsp;/&nbsp; Transporte público en Querétaro</div>
+  <div class="kicker">Proyecto de estadía &nbsp;/&nbsp; Transporte público en Querétaro</div>
   <h1>Rutas que conectan,<br>zonas que esperan</h1>
   <p>Así se reparte el transporte público en Querétaro: dónde hay más servicio, dónde falta y qué se
   podría mejorar.</p>
@@ -955,7 +955,7 @@ if pestana == "Rutas":
 # ------------------------------------------------------------------ metodología
 if pestana == "Metodología":
     seccion("Metodología", "¿Cómo se hizo este proyecto?",
-            "Qronecta es el proyecto que hice como parte de mi estancia en la carrera de Ingeniería en Datos e "
+            "Qronecta es el proyecto que hice como parte de mi estadía en el TSU en Datos e "
             "Inteligencia Artificial. La pregunta que quería responder era: ¿cómo están distribuidas las rutas y paradas del "
             "transporte público en Querétaro y qué zonas tienen una mayor concentración de transporte?")
 
@@ -1019,7 +1019,7 @@ if pestana == "Metodología":
     # ---- sobre mí
     seccion("Sobre mí", AUTOR)
     st.markdown(
-        f"Soy estudiante de **{CARRERA}** en la **{UNIVERSIDAD}**. Hice este proyecto para mi estancia porque "
+        f"Soy estudiante del **{CARRERA}** en la **{UNIVERSIDAD}**. Hice este proyecto para mi estadía porque "
         "quería trabajar con datos reales de mi ciudad y mostrar los resultados de una forma que cualquier "
         "persona pueda entender, sepa o no de programación.")
     links = [(nombre, url) for nombre, url in [("GitHub", GITHUB), ("LinkedIn", LINKEDIN),
@@ -1027,5 +1027,5 @@ if pestana == "Metodología":
     if links:
         st.markdown(" &nbsp;&nbsp;/&nbsp;&nbsp; ".join(f"[{n}]({u})" for n, u in links), unsafe_allow_html=True)
 
-st.markdown('<div class="pie">Qronecta &nbsp;/&nbsp; Javier Yael Narváez Olguín &nbsp;/&nbsp; Ingeniería en Datos e Inteligencia Artificial'
-            '&nbsp;/&nbsp; Proyecto de estancia</div>', unsafe_allow_html=True)
+st.markdown('<div class="pie">Qronecta &nbsp;/&nbsp; Javier Yael Narváez Olguín &nbsp;/&nbsp; TSU en Datos e Inteligencia Artificial'
+            '&nbsp;/&nbsp; Proyecto de estadía</div>', unsafe_allow_html=True)
